@@ -107,7 +107,7 @@ export default function SampleDownloadForm({ pdfUrl, calendlyUrl }: SampleDownlo
           <span>No credit card required</span>
           <span>•</span>
           <a href="/pricing" className="text-slate-900 font-medium underline hover:text-slate-700">
-            Self-serve tool access from $49/mo
+            Founder-onboarded tool access from $49/mo
           </a>
           <span>•</span>
           <a
