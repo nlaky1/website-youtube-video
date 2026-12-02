@@ -5291,5 +5291,112 @@ When an external auditor reviews your ASC 606 policy memo under PCAOB AS 1105, t
 **Soluqube** codifies your ASC 606 policy elections directly into its deterministic contract engine — automatically enforcing 1-year financing checks, isolating ramp-up pricing from Right-to-Invoice disqualifications, and generating SHA-256 hashed audit workpapers (Patent Pending App. No. 202621096305).
 
 Test your multi-element allocations with our free [SSP Allocation Calculator](https://soluqube.com/tools/ssp-allocation-calculator) or explore the [ASC 606 Revenue Recognition Hub](https://soluqube.com/asc-606).`
+  },
+  {
+    slug: "disaggregated-revenue-disclosures-asc-606-10-50-5",
+    title: "Disaggregated Revenue under ASC 606-10-50-5 Guide",
+    subtitle: "What disaggregated revenue means under ASC 606 and IFRS 15, how SaaS teams choose disclosure categories, and how to tie footnotes back to the P&L.",
+    publishedAt: "December 2, 2026",
+    readTime: "8 min read",
+    author: {
+      name: "Soluqube Editorial",
+      role: "Technical Accounting Content",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80"
+    },
+    tags: ["ASC 606", "IFRS 15", "Disaggregated Revenue", "SEC Disclosures", "SaaS Accounting"],
+    targetQuery: "disaggregated revenue meaning asc 606",
+    definitionAnchor: "Disaggregated revenue under ASC 606-10-50-5 and IFRS 15.114 means breaking down total contract revenue into meaningful economic categories — such as timing of transfer (point-in-time vs. over-time), product line, geography, or contract duration — so financial statement users can evaluate how nature, amount, timing, and uncertainty of revenue and cash flows are affected by economic factors.",
+    excerpt: "Understand disaggregated revenue under ASC 606-10-50-5 and IFRS 15.114, category selection rules, and worked SaaS footnote reconciliation.",
+    toc: [
+      { id: "what-disaggregated-revenue-means-under-asc-606", label: "What disaggregated revenue means" },
+      { id: "how-to-select-disaggregation-categories", label: "Selecting disaggregation categories" },
+      { id: "worked-saas-disaggregated-revenue-footnote", label: "Worked SaaS footnote & P&L tie-out" },
+      { id: "public-vs-private-company-relief-elections", label: "Public vs private company relief" },
+      { id: "sec-comment-letter-traps-and-audit-checks", label: "SEC comment traps & audit checks" }
+    ],
+    faqs: [
+      {
+        question: "What does disaggregated revenue mean under ASC 606?",
+        answer: "Under ASC 606-10-50-5, disaggregated revenue means breaking down total customer contract revenue into categories—such as timing of transfer (point-in-time vs. over-time), product line, or geography—that show how economic factors affect the nature, amount, timing, and uncertainty of revenue and cash flows."
+      },
+      {
+        question: "Is disaggregated revenue mandatory for private companies under US GAAP?",
+        answer: "Private companies under US GAAP must still disclose disaggregated revenue, but ASC 606-10-50-7 allows a practical expedient where they only need to disaggregate quantitatively by timing of transfer (point-in-time vs. over-time) alongside qualitative descriptions."
+      },
+      {
+        question: "How does relative SSP allocation affect disaggregated revenue disclosures?",
+        answer: "For bundled contracts, companies cannot disaggregate revenue using invoice line prices. Each obligation must first receive its relative-SSP allocated transaction price under Step 4 before being grouped into disaggregated revenue categories."
+      },
+      {
+        question: "What is the difference between ASC 606 disaggregation and IFRS 15.114?",
+        answer: "The core principle and category examples are converged between ASC 606-10-50-5 and IFRS 15.114. However, ASC 606 provides a simplified disaggregation relief election for nonpublic US GAAP entities, whereas IFRS 15 applies uniformly without private-company relief."
+      }
+    ],
+    content: `## What disaggregated revenue means under ASC 606
+
+**Disaggregated revenue** is the mandatory breakdown of an entity's total revenue from contracts with customers (\`ASC 606-10-50-5\` and \`IFRS 15.114\`) into distinct categories that depict how economic factors affect the nature, amount, timing, and uncertainty of revenue and cash flows.
+
+Instead of reporting a single top-line "Revenue: $48.0M" number on the income statement, management must disclose a granular table in the revenue footnote showing the underlying drivers—such as recurring SaaS subscriptions recognized over time versus upfront software licenses or implementation services.
+
+### Core Objective
+Investors and auditors use revenue disaggregation to see whether growth comes from predictable multi-year subscriptions, one-time professional services, or volatile usage fees, and to compare revenue recognition timing across product lines.
+
+---
+
+## Selecting disaggregation categories
+
+Neither **ASC 606-10-55-89 through 55-91** nor **IFRS 15.B87–B89** prescribes a rigid one-size-fits-all template. Instead, the standard requires management to evaluate **both internal and external** reporting sources:
+
+1. **Internal Management Reporting**: Board decks, executive KPIs, and CODM (Chief Operating Decision Maker) segment packages.
+2. **External Communications**: Earnings releases, investor presentations, and annual MD&A commentary.
+3. **Contract-Level Economics**: Timing of transfer, contract duration, sales channel, or customer vertical.
+
+| Disaggregation Dimension | Typical SaaS Categories | Economic Signal Captured |
+|---|---|---|
+| **Timing of Transfer** | Point-in-Time (On-Premise License) vs. Over-Time (Cloud SaaS & Support) | Distinguishes upfront Day-1 spikes from ratable recurring revenue |
+| **Product / Service Line** | Platform Subscription, Usage/API Metering, Professional Services | Isolates high-margin software from low-margin implementation |
+| **Geography / Jurisdiction** | United States, EMEA, APAC / India | Captures currency, regulatory, and regional demand exposure |
+| **Customer / Channel** | Enterprise Direct vs. Self-Serve / Partner Channel | Shows churn and expansion sensitivity across buyer tiers |
+
+---
+
+## Worked SaaS footnote & P&L tie-out
+
+Under **ASC 606-10-50-6**, an entity must also explain the relationship between disaggregated revenue and segment revenue disclosed under **ASC 280** (if applicable), ensuring the footnote table reconciles **to the exact cent** with total revenue on the Statement of Operations.
+
+Consider **Veritas Cloud Inc.**, a dual-model B2B software vendor reporting **$12,450,000.00** in total FY 2026 revenue across Cloud SaaS, On-Premise Edge Licenses, and Implementation:
+
+| Disaggregation Category | Q1 2026 ($) | Q2 2026 ($) | Q3 2026 ($) | Q4 2026 ($) | FY 2026 Total ($) | Recognition Pattern |
+|---|---|---|---|---|---|---|
+| **Cloud SaaS Subscriptions** | 2,100,000.00 | 2,250,000.00 | 2,400,000.00 | 2,550,000.00 | **9,300,000.00** | Over Time (Ratable) |
+| **On-Premise Term Licenses** | 450,000.00 | 300,000.00 | 600,000.00 | 750,000.00 | **2,100,000.00** | Point in Time (Delivery) |
+| **Implementation & Training** | 250,000.00 | 260,000.00 | 270,000.00 | 270,000.00 | **1,050,000.00** | Over Time (Input Cost) |
+| **Total Disaggregated Revenue** | **2,800,000.00** | **2,810,000.00** | **3,270,000.00** | **3,570,000.00** | **12,450,000.00** | **100% P&L Tie-Out** |
+
+### Why Relative-SSP Drives This Table
+In bundled enterprise contracts, you cannot populate this footnote from invoice billing lines. If an enterprise signs a bundled $120,000 contract for Cloud SaaS + Edge License + Implementation, **ASC 606 Step 4** requires allocating the transaction price by relative standalone selling price (SSP) **before** assigning amounts to each disaggregated revenue bucket.
+
+---
+
+## Public vs private company relief
+
+Under **ASC 606-10-50-7**, nonpublic entities (private SaaS companies under US GAAP) may elect a **private company practical expedient** for disaggregation:
+- **Public Entities (SEC Filers)**: Must disclose full multi-dimensional disaggregation tables and reconcile them to segment reporting.
+- **Private Entities (US GAAP)**: May elect to disaggregate revenue **only** by **timing of transfer** (goods or services transferred at a point in time vs. over time), plus qualitative descriptions of how economic factors affect cash flows.
+- **IFRS 15 Entities**: IFRS 15 provides **no** private company exemption for disaggregation disclosures under \`IFRS 15.114\`.
+
+---
+
+## SEC comment traps & audit checks
+
+When reviewing disaggregated revenue disclosures under **PCAOB AS 1105** or SEC Division of Corporation Finance reviews, three recurring issues trigger audit adjustments or SEC comment letters:
+
+1. **MD&A vs. Footnote Mismatch**: Mentioning "AI Add-On revenue grew 40%" in earnings calls or MD&A while omitting AI Add-Ons from the ASC 606 disaggregation footnote.
+2. **Stated Price Instead of Allocated SSP**: Grouping revenue into product buckets using commercial order-form prices rather than relative-SSP allocated revenue.
+3. **Out-of-Period Plugs**: Footnote subtotals failing to tie to the Statement of Operations due to floating-point rounding drift across multi-year schedules.
+
+**Soluqube** prevents all three errors at the subledger layer. By computing relative-SSP allocations and multi-period schedules in deterministic integer arithmetic with terminal-period remainder absorption, every performance obligation rolls up cleanly by obligation type, timing (point-in-time vs. over-time), and jurisdiction—with SHA-256 hashed audit workpapers (Patent Pending App. No. 202621096305).
+
+Model your multi-element allocations with our free [SSP Allocation Calculator](https://soluqube.com/tools/ssp-allocation-calculator) or explore our [ASC 606 Revenue Recognition Hub](https://soluqube.com/asc-606).`
   }
 ];

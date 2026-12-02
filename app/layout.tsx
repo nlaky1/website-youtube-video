@@ -114,7 +114,10 @@ const structuredData = {
         "https://client.soluqube.com",
         "https://www.crunchbase.com/organization/soluqube",
         "https://www.linkedin.com/company/soluqube",
-        "https://www.saashub.com/soluqube"
+        "https://www.saashub.com/soluqube",
+        "https://www.f6s.com/soluqube",
+        "https://sourceforge.net/software/product/Soluqube/",
+        "https://www.g2.com/products/soluqube/reviews"
       ],
       description:
         "Soluqube is a revenue allocation and schedule engine for ASC 606 and Ind AS 115: relative-SSP allocation that ties to the cent, with clause evidence for each performance obligation.",
@@ -123,6 +126,8 @@ const structuredData = {
       "@type": "SoftwareApplication",
       "@id": "https://soluqube.com/#software",
       name: "Soluqube",
+      url: "https://soluqube.com",
+      publisher: { "@id": "https://soluqube.com/#organization" },
       applicationCategory: "FinancialApplication, BusinessApplication",
       operatingSystem: "Web",
       areaServed: [
