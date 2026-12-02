@@ -3862,10 +3862,10 @@ To try it on your own contracts, send three of your hardest bundled contracts th
   },
   {
     slug: "expected-cost-plus-margin-approach-ssp-example",
-    title: "How to use the expected cost plus margin approach",
-    subtitle: "How to estimate SSP with the expected cost plus margin approach under ASC 606-10-32-34(b): which costs count, how to set the margin, and a worked example.",
+    title: "Expected Cost Plus Margin Approach: ASC 606 SSP Guide",
+    subtitle: "Estimate standalone selling price using expected cost plus margin under ASC 606-10-32-34(b) with worked SaaS examples and free SSP calculator.",
     publishedAt: "October 31, 2026",
-    updatedAt: "October 31, 2026",
+    updatedAt: "December 2, 2026",
     readTime: "6 min read",
     author: {
       name: "Soluqube Editorial",
@@ -4282,10 +4282,10 @@ Try allocating your own multi-element contracts client-side with the free [Soluq
   ,
   {
     slug: "revenue-accounting-memo-alternatives-asc-606",
-    title: "Revenue Accounting Memo Alternatives: From Manual Word Docs to Deterministic Subledgers",
-    subtitle: "Why finance teams are replacing 20-page manual Word and Excel revenue memos with automated, clause-anchored contract subledgers that survive Big 4 audit review.",
+    title: "Revenue Memo Alternatives: Audit-Ready ASC 606 Workpapers",
+    subtitle: "Replace manual Word and Excel revenue memos with clause-anchored ASC 606 schedules and hashed audit workpapers. Free 3-contract sample.",
     publishedAt: "November 7, 2026",
-    updatedAt: "November 7, 2026",
+    updatedAt: "December 2, 2026",
     readTime: "8 min read",
     author: {
       name: "Soluqube Editorial",
@@ -4875,9 +4875,10 @@ To evaluate your contract allocations, try our free [SSP Allocation Calculator](
   },
   {
     slug: "can-sage-intacct-handle-asc-606-hybrid-subscription-contracts",
-    title: "Can Sage Intacct Handle ASC 606 for Hybrid Subscriptions?",
-    subtitle: "An architectural analysis of Sage Intacct revenue recognition limitations for multi-element contracts, Salesforce CPQ sync, and hybrid allocations.",
+    title: "Can Sage Intacct Handle ASC 606 Hybrid Subscriptions?",
+    subtitle: "See where Sage Intacct breaks on hybrid SSP allocations and Salesforce CPQ sync, plus how to export clean tie-out journal entries.",
     publishedAt: "November 9, 2026",
+    updatedAt: "December 2, 2026",
     updatedAt: "November 9, 2026",
     readTime: "11 min read",
     author: {

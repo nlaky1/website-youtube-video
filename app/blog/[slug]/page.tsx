@@ -207,6 +207,7 @@ export default function BlogPostPage({ params }: Props) {
         },
         "publisher": {
           "@type": "Organization",
+          "@id": "https://soluqube.com/#organization",
           "name": "Soluqube",
           "url": "https://soluqube.com",
           "logo": {
@@ -214,6 +215,7 @@ export default function BlogPostPage({ params }: Props) {
             "url": "https://soluqube.com/icon.png"
           }
         },
+        "about": { "@id": "https://soluqube.com/#software" },
         "datePublished": toIsoDate(post.publishedAt),
         "dateModified": toIsoDate(post.updatedAt ?? post.publishedAt),
         "image": `${SITE}/og-image.jpg`,
@@ -356,6 +358,40 @@ export default function BlogPostPage({ params }: Props) {
                 {post.content}
               </ReactMarkdown>
             </div>
+
+            {/* MONEY-PAGE CONVERSION BRIDGE (Internal Link Equity + Direct Lead Capture) */}
+            <aside className="p-5 sm:p-6 rounded-2xl bg-slate-900 text-white border border-slate-800 space-y-3">
+              <div className="text-[11px] font-mono uppercase tracking-wider text-emerald-400 font-semibold">
+                Audit-Ready ASC 606 &amp; Ind AS 115 Workpapers
+              </div>
+              <h3 className="text-base sm:text-lg font-bold tracking-tight">
+                Stop reconciling multi-element SSP allocations in fragile spreadsheets
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
+                Run your own relative-SSP allocation in the browser, inspect a real SEC contract workpaper, or send us 3 signed contracts for a free 48-hour audit-defense schedule.
+              </p>
+              <div className="flex flex-wrap gap-2.5 pt-1">
+                <Link
+                  href="/tools/ssp-allocation-calculator"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-xs transition"
+                >
+                  <span>Free SSP Calculator</span>
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  href="/samples/ssp-sample"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-800 hover:bg-slate-700 text-white font-medium text-xs border border-slate-700 transition"
+                >
+                  <span>View Sample Workpaper</span>
+                </Link>
+                <Link
+                  href="/book-demo"
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white/10 hover:bg-white/20 text-white font-medium text-xs transition"
+                >
+                  <span>Free 3-Contract Proof Run</span>
+                </Link>
+              </div>
+            </aside>
 
             {/* TAGS FOOTER */}
             <div className="pt-8 border-t border-slate-200 flex flex-wrap items-center gap-2">
