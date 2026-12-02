@@ -5059,5 +5059,237 @@ Soluqube acts as a specialized contract revenue subledger that complements Sage 
 - **Audit-Ready Evidence**: Produces an immutable, SHA-256 hashed workpaper package that auditors can independently re-perform in 60 seconds (Patent Pending App. No. 202621096305).
 
 To model your multi-element contract allocations, test our free [SSP Allocation Calculator](https://soluqube.com/tools/ssp-allocation-calculator) or explore our [ASC 606 Revenue Recognition Hub](https://soluqube.com/asc-606).`
+  },
+  {
+    slug: "contract-assets-vs-accounts-receivable-asc-606-unbilled-revenue",
+    title: "Contract Assets vs Accounts Receivable under ASC 606",
+    subtitle: "How to distinguish conditional contract assets from unconditional accounts receivable, handle unbilled revenue, and net contract balances correctly on the balance sheet.",
+    publishedAt: "December 2, 2026",
+    readTime: "9 min read",
+    author: {
+      name: "Soluqube Editorial",
+      role: "Technical Accounting Content",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80"
+    },
+    tags: ["ASC 606", "IFRS 15", "Contract Assets", "Unbilled Revenue", "Balance Sheet"],
+    targetQuery: "unbilled receivables contract assets asc 606",
+    definitionAnchor: "Under ASC 606-10-45-2 and IFRS 15.107, a contract asset is a vendor's right to consideration conditioned on something other than the passage of time (such as future milestone delivery or cross-deliverable completion). Once the right to payment depends solely on the passage of time, it must be reclassified as an unconditional account receivable.",
+    excerpt: "Distinguish conditional contract assets from unconditional receivables under ASC 606-10-45, with worked unbilled revenue journal entries and netting rules.",
+    toc: [
+      { id: "conditional-vs-unconditional-rights", label: "Conditional vs unconditional rights" },
+      { id: "comparison-matrix-contract-balances", label: "Contract balance comparison matrix" },
+      { id: "contract-level-netting-rule", label: "The contract-level netting rule" },
+      { id: "worked-example-unbilled-revenue-journal-entries", label: "Worked example & journal entries" },
+      { id: "cecl-impairment-and-audit-workpapers", label: "ASC 326 (CECL) & audit workpapers" },
+      { id: "automating-contract-asset-schedules", label: "Automating contract asset schedules" }
+    ],
+    faqs: [
+      {
+        question: "What is the difference between a contract asset and an unbilled receivable under ASC 606?",
+        answer: "A contract asset is a conditional right to consideration where billing depends on future performance, milestone delivery, or customer acceptance. An unbilled receivable is an unconditional right to consideration where only the passage of time is required before the invoice is issued."
+      },
+      {
+        question: "Can a single contract have both a contract asset and a contract liability?",
+        answer: "No. Under ASC 606-10-45-1, a contract's rights and performance obligations must be netted at the contract level and presented as either a single net contract asset or a single net contract liability."
+      },
+      {
+        question: "Are accounts receivable netted against contract liabilities?",
+        answer: "No. Unconditional accounts receivable are excluded from contract asset/liability netting and are always presented separately in Trade Accounts Receivable."
+      },
+      {
+        question: "Are contract assets subject to ASC 326 (CECL) credit loss impairment?",
+        answer: "Yes. ASC 606-10-45-3 requires contract assets to be assessed for impairment using the same expected credit loss framework (ASC 326) applied to trade receivables."
+      }
+    ],
+    content: `## Conditional vs unconditional rights
+
+When a company recognizes revenue faster than it bills the customer, an unbilled balance arises on the balance sheet. Under legacy GAAP (ASC 605), finance teams often lumped all of these balances into a single **Unbilled Receivables** line. Under **ASC 606-10-45-2 through 45-4** and **IFRS 15.107–108**, that shortcut is non-compliant.
+
+The standard requires splitting unbilled balances into two distinct balance sheet accounts based on **conditionality**:
+
+1. **Contract Asset (Conditional Right)**: The vendor has transferred goods or services to the customer, **but** the legal right to invoice and collect payment is conditioned on something other than the passage of time — for example, completing a subsequent implementation milestone, delivering a companion hardware unit, or obtaining formal customer acceptance.
+2. **Accounts Receivable / Unbilled Receivable (Unconditional Right)**: The vendor has transferred goods or services, and **only the passage of time** is required before payment is due (for example, usage or ratable subscription delivered in Q1 under a contractually scheduled Q2 annual-in-arrears invoice).
+
+### Why the Distinction Matters to Auditors
+Contract assets carry **performance risk** (if the vendor fails to deliver the remaining obligation, the customer may not owe the consideration), whereas accounts receivable carry **credit risk** only. Mixing them misstates working capital liquidity and distorts **ASC 326 (CECL)** credit loss disclosures.
+
+---
+
+## Contract balance comparison matrix
+
+| Balance Sheet Account | Governing Standard | Trigger Event | Conditionality | Presentation Rule |
+|---|---|---|---|---|
+| **Contract Asset** | ASC 606-10-45-3 | Performance transferred ahead of billing | Conditioned on future performance / acceptance | Separate line item (or disclosed in footnotes); subject to ASC 326 |
+| **Accounts Receivable (Unbilled)** | ASC 606-10-45-4 | Performance transferred; invoice date not yet reached | **Unconditional** (only passage of time remains) | Included in Trade Receivables; subject to ASC 326 |
+| **Contract Liability (Deferred Revenue)** | ASC 606-10-45-2 | Cash received or unconditional right to invoice ahead of performance | Customer paid / billed before control transfers | Netted at contract level against any Contract Asset |
+
+---
+
+## The contract-level netting rule
+
+A frequent close error occurs when a multi-element contract has both an unbilled delivered obligation (e.g., an upfront on-premise license) and a billed undelivered obligation (e.g., prepaid annual support).
+
+Under **ASC 606-10-45-1** and FASB TRG Memo 7:
+- **Single Net Position Per Contract**: A single contract **cannot** simultaneously report both a Contract Asset and a Contract Liability on the balance sheet. You must net them at the **contract level** to present either a single net Contract Asset or a single net Contract Liability.
+- **No Cross-Contract Netting**: You may not net a Contract Asset from Customer A against a Contract Liability from Customer B.
+- **Receivables Are Never Netted**: Unconditional Accounts Receivable are **excluded** from the contract asset/liability netting calculation — they always remain gross in Accounts Receivable.
+
+---
+
+## Worked example & journal entries
+
+Consider **Apex Cloud Corp**, which signs a 12-month enterprise contract on **January 1, 2026** with two performance obligations:
+- **Obligation 1: Term Software License (Point in Time)** — Delivered Jan 1, 2026. Allocated SSP transaction price: **$60,000.00**.
+- **Obligation 2: Custom Integration Services (Over Time)** — Delivered Jan 1 to Mar 31, 2026. Allocated SSP transaction price: **$60,000.00**.
+- **Total Contract Value**: **$120,000.00**.
+- **Contractual Billing Schedule**: $0 upfront. The entire **$120,000.00** invoice is contractually triggered **only upon formal UAT sign-off** of the Integration Services on March 31, 2026 (Net 30 terms).
+
+Because Apex cannot legally invoice for the $60,000 license until Integration UAT passes, the $60,000 right to consideration on January 1 is **conditional on future performance** — making it a **Contract Asset**, not an Account Receivable.
+
+### Period-by-Period Journal Entries
+
+| Date | Event | Account | Debit ($) | Credit ($) |
+|---|---|---|---|---|
+| **Jan 1, 2026** | License delivered; billing gated by UAT | **Contract Asset** | 60,000.00 | — |
+| | | **Revenue — License** | — | 60,000.00 |
+| **Jan 31, 2026** | Month 1 Integration progress (1/3) | **Contract Asset** | 20,000.00 | — |
+| | | **Revenue — Services** | — | 20,000.00 |
+| **Feb 28, 2026** | Month 2 Integration progress (1/3) | **Contract Asset** | 20,000.00 | — |
+| | | **Revenue — Services** | — | 20,000.00 |
+| **Mar 31, 2026** | Month 3 Integration progress (1/3) | **Contract Asset** | 20,000.00 | — |
+| | | **Revenue — Services** | — | 20,000.00 |
+| **Mar 31, 2026** | UAT signed; unconditional invoice issued | **Accounts Receivable** | 120,000.00 | — |
+| | | **Contract Asset** | — | 120,000.00 |
+| **Apr 30, 2026** | Customer settles Net 30 invoice | **Cash** | 120,000.00 | — |
+| | | **Accounts Receivable** | — | 120,000.00 |
+
+Notice the tie-out: Contract Asset builds to $120,000.00 across Q1 and clears to **$0.00** the moment UAT sign-off converts the conditional right into an unconditional Account Receivable.
+
+---
+
+## ASC 326 (CECL) & audit workpapers
+
+Under **ASC 606-10-45-3**, Contract Assets must be assessed for impairment in accordance with **ASC 326 (Credit Losses)** on the same basis as trade receivables:
+1. **Opening & Closing Roll-Forward (ASC 606-10-50-8)**: Public and audited private SaaS entities must disclose opening and closing balances of receivables, contract assets, and contract liabilities, plus revenue recognized from beginning contract liabilities.
+2. **Significant Changes Explanation (ASC 606-10-50-10)**: Auditors inspect explanations for large swings in Contract Assets (such as multi-year ramp deals, milestone delays, or contract modifications).
+3. **Clause-Level Grounding (PCAOB AS 1105)**: Every Contract Asset balance on the balance sheet must trace back to the exact contractual billing condition (milestone, acceptance clause, or annual billing anniversary) in the signed agreement.
+
+---
+
+## Automating contract asset schedules
+
+Tracking conditional vs. unconditional billing triggers across hundreds of SaaS contracts in Excel frequently leads to stale reclassifications and netted balance sheet errors.
+
+**Soluqube** automates the entire contract-to-subledger pipeline:
+- **Clause Extraction**: Identifies billing milestones, acceptance criteria, and payment terms directly from executed PDFs with verbatim page citations.
+- **Deterministic Integer Schedules**: Computes allocated revenue, contract assets, and contract liabilities in exact integer arithmetic with terminal-period remainder absorption so every schedule ties out to $0.00.
+- **Audit-Ready Roll-Forwards**: Exports clean journal entry batches and SHA-256 hashed workpaper packages ready for external audit inspection (Patent Pending App. No. 202621096305).
+
+Model your multi-element allocations now with our free [SSP Allocation Calculator](https://soluqube.com/tools/ssp-allocation-calculator) or review our [ASC 606 Revenue Recognition Hub](https://soluqube.com/asc-606).`
+  },
+  {
+    slug: "asc-606-practical-expedients-saas-accounting-guide",
+    title: "ASC 606 Practical Expedients: Complete SaaS Guide",
+    subtitle: "How B2B SaaS finance teams apply the 5 core ASC 606 and IFRS 15 practical expedients to simplify financing, usage billing, commission capitalization, and RPO disclosures without failing audit.",
+    publishedAt: "December 2, 2026",
+    readTime: "8 min read",
+    author: {
+      name: "Soluqube Editorial",
+      role: "Technical Accounting Content",
+      avatar: "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80"
+    },
+    tags: ["ASC 606", "IFRS 15", "Practical Expedients", "SaaS Accounting", "Audit Compliance"],
+    targetQuery: "practical expedients asc 606",
+    definitionAnchor: "ASC 606 practical expedients are optional accounting shortcuts permitted by FASB and IASB to reduce compliance cost where the financial statement impact is immaterial. The five core expedients for SaaS cover the portfolio approach, the one-year significant financing component, the right-to-invoice method, sub-one-year contract cost expensing, and remaining performance obligation disclosures.",
+    excerpt: "Apply all 5 ASC 606 practical expedients for SaaS — financing, portfolio, right-to-invoice, contract costs, and RPO — with election rules and audit traps.",
+    toc: [
+      { id: "the-5-core-asc-606-practical-expedients", label: "The 5 core ASC 606 expedients" },
+      { id: "expedient-election-and-disclosure-matrix", label: "Election & disclosure matrix" },
+      { id: "right-to-invoice-worked-example-and-traps", label: "Right-to-invoice worked example & traps" },
+      { id: "commission-capitalization-1-year-expedient", label: "Commission capitalization (<1 year)" },
+      { id: "audit-documentation-requirements", label: "Audit documentation requirements" }
+    ],
+    faqs: [
+      {
+        question: "Do you have to disclose ASC 606 practical expedients in financial statements?",
+        answer: "Yes. Under ASC 606-10-50-22, entities that elect the one-year significant financing component expedient or the sub-one-year contract cost expedient must disclose those elections in their financial statement footnotes."
+      },
+      {
+        question: "Can I use the right-to-invoice practical expedient for ramping SaaS contracts?",
+        answer: "No. When unit prices escalate or step down across contract years for the same underlying software service, the invoiced amount does not correspond directly to the value delivered to the customer, disqualifying the right-to-invoice expedient."
+      },
+      {
+        question: "When can a SaaS company expense sales commissions using the 1-year practical expedient?",
+        answer: "You can only expense commissions as incurred under ASC 340-40-25-4 if the total amortization period is one year or less—which generally requires that renewal commissions are commensurate with initial contract commissions."
+      },
+      {
+        question: "Does the 1-year financing practical expedient apply to multi-year contracts billed annually?",
+        answer: "Yes, if the customer pays annually in advance for each annual service period, the time between transfer of each year's service and payment is one year or less, qualifying for the financing expedient."
+      }
+    ],
+    content: `## The 5 core ASC 606 practical expedients
+
+Applying the full five-step model of **ASC 606** and **IFRS 15** to every single customer contract can create disproportionate accounting overhead. To balance rigor with operational practicality, standard setters built explicit **practical expedients** into the guidance.
+
+For B2B SaaS and software companies, five practical expedients govern 95% of day-to-day policy elections:
+
+1. **Portfolio Approach (ASC 606-10-10-4)**: Allows an entity to apply ASC 606 to a portfolio of contracts with similar characteristics rather than contract-by-contract, provided the entity reasonably expects the financial statement result would not differ materially.
+2. **Significant Financing Component — 1-Year Expedient (ASC 606-10-32-18)**: Eliminates the requirement to adjust the transaction price for the time value of money (imputed interest) if, at contract inception, the period between when the vendor transfers the service and when the customer pays is **one year or less**.
+3. **Right-to-Invoice Expedient (ASC 606-10-55-18)**: Allows an entity to recognize revenue in the exact amount to which it has a right to invoice, **if** that invoiced amount corresponds directly with the value to the customer of performance completed to date.
+4. **Incremental Costs of Obtaining a Contract — <1 Year (ASC 340-40-25-4)**: Permits expensing sales commissions as incurred (rather than capitalizing and amortizing them) if the amortization period of the asset would have been **one year or less**.
+5. **Remaining Performance Obligations (RPO) Disclosure Expedient (ASC 606-10-50-14)**: Exempts entities from disclosing the transaction price allocated to unsatisfied obligations if the contract has an original expected duration of **one year or less**, or if revenue is recognized under the Right-to-Invoice expedient.
+
+---
+
+## Election & disclosure matrix
+
+Practical expedients are **not automatic**. Under **ASC 606-10-50-22**, if an entity elects the Significant Financing Component expedient or the Contract Cost (<1 year) expedient, it **must disclose** that election in its financial statement footnotes.
+
+| Practical Expedient | Codification Reference | Mandatory Footnote Disclosure? | Primary SaaS Use Case |
+|---|---|---|---|
+| **Portfolio Approach** | ASC 606-10-10-4 | Best practice (policy note) | Grouping high-volume, standardized monthly self-serve plans |
+| **1-Year Financing Component** | ASC 606-10-32-18 | **Yes (ASC 606-10-50-22)** | Annual upfront billing on 12-month SaaS subscriptions |
+| **Right-to-Invoice** | ASC 606-10-55-18 | **Yes (via RPO note)** | Pure usage-based API billing or fixed-rate T&M consulting |
+| **<1 Year Contract Costs** | ASC 340-40-25-4 | **Yes (ASC 340-40-50-3)** | Sales commissions where renewal commissions are commensurate |
+| **RPO Disclosure Exemption** | ASC 606-10-50-14 | **Yes (ASC 606-10-50-15)** | Excluding 12-month contracts from the RPO backlog table |
+
+---
+
+## Right-to-invoice worked example & traps
+
+The **Right-to-Invoice expedient (ASC 606-10-55-18)** is the most frequently misapplied expedient in SaaS audits. It **only** works when each billed unit reflects a standalone, consistent value delivered to the customer.
+
+### When It Passes Audit (Compliant)
+- **Contract**: Cloud API access billed monthly at **$0.01 per API call** with no upfront fee, no minimum commitment, and no tiered rate step-downs.
+- **Accounting**: Every call gives the customer equal incremental value. Revenue recognized each month equals the exact monthly invoice amount.
+
+### When It Fails Audit (Non-Compliant Traps)
+1. **Ramping Per-Seat or Tiered Pricing**: If Year 1 is priced at $10/seat and Year 2 is priced at $14/seat for the exact same software functionality, the invoice does **not** correspond directly to value delivered. You **cannot** use Right-to-Invoice; you must calculate total transaction price and recognize ratably ($12/seat/mo).
+2. **Upfront Non-Refundable Onboarding Fees**: If a usage contract includes a $15,000 non-refundable setup fee that is not a distinct performance obligation, Right-to-Invoice is disqualified for the bundled obligation.
+3. **Volume Tier Retroactive Resets**: Tiered usage pricing that retroactively discounts earlier consumption requires variable consideration estimation rather than pure Right-to-Invoice recognition.
+
+---
+
+## Commission capitalization (<1 year)
+
+Under **ASC 340-40-25-4**, a SaaS company can immediately expense sales commissions when incurred **only** if the amortization period would have been **12 months or less**.
+
+**The SaaS Renewal Trap**:
+- If an Account Executive earns a **10% commission** on a 1-year initial contract, and **0% (or 2%) commission** on customer renewals, the initial commission benefits **both** the initial year and expected future renewal periods (often 3–5 years).
+- Because the true amortization period exceeds 1 year, the <1 year practical expedient **cannot be used** — the commission must be capitalized and amortized over the customer life.
+- The expedient is valid **only** if renewal commissions are **commensurate** with initial commissions (e.g., 10% on Year 1 and 10% on Year 2 renewal) or if contracts have no anticipated renewals.
+
+---
+
+## Audit documentation requirements
+
+When an external auditor reviews your ASC 606 policy memo under PCAOB AS 1105, they verify three things for every practical expedient elected:
+1. **Consistency**: An expedient must be applied **consistently** to all similar contracts in similar circumstances — you cannot cherry-pick contracts quarter by quarter.
+2. **Materiality Quantitative Support**: For the Portfolio Approach, management must retain a quantitative test proving the portfolio result does not materially differ from contract-by-contract accounting.
+3. **Footnote Alignment**: Every elected expedient in the subledger must match the exact accounting policy disclosures in the annual financial statements.
+
+**Soluqube** codifies your ASC 606 policy elections directly into its deterministic contract engine — automatically enforcing 1-year financing checks, isolating ramp-up pricing from Right-to-Invoice disqualifications, and generating SHA-256 hashed audit workpapers (Patent Pending App. No. 202621096305).
+
+Test your multi-element allocations with our free [SSP Allocation Calculator](https://soluqube.com/tools/ssp-allocation-calculator) or explore the [ASC 606 Revenue Recognition Hub](https://soluqube.com/asc-606).`
   }
 ];
