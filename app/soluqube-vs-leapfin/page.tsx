@@ -96,9 +96,24 @@ export default function SoluqubeVsLeapfinPage() {
               Contract Audit Intelligence vs. Transaction Streaming
             </span>
           </h1>
-          <p className="text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed mb-10">
+          <p className="text-lg text-slate-400 max-w-3xl mx-auto leading-relaxed mb-6">
             Leapfin was built to solve payment event pipelines for high-volume B2C apps. Soluqube is engineered for B2B finance leaders who need to audit unstructured, bespoke legal contracts with clause evidence per obligation (page, verbatim excerpt and a highlighted line) and integer (BigInt) math that ties to the cent.
           </p>
+          <div className="flex flex-wrap justify-center gap-3 mb-10">
+            <Link
+              href="/tools/ssp-allocation-calculator"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-cyan-500 hover:bg-cyan-400 text-slate-950 font-semibold text-sm transition"
+            >
+              <span>Free SSP Allocation Calculator</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/samples/ssp-sample"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-sm transition"
+            >
+              <span>View Sample Audit Workpaper</span>
+            </Link>
+          </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-left">
             <div className="p-4 rounded-xl border border-slate-800 bg-slate-900/40">

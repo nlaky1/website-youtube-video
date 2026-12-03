@@ -303,14 +303,31 @@ export default function BlogPostPage({ params }: Props) {
             {post.subtitle}
           </p>
 
-          {/* Author Byline */}
-          <div className="pt-4 flex items-center gap-3 border-t border-slate-100 max-w-xl">
-            <div className="w-10 h-10 rounded-full bg-slate-900 text-white font-bold font-mono flex items-center justify-center text-xs shadow-xs">
-              {post.author.name.split(" ").map(n => n[0]).join("")}
+          {/* Author Byline & Above-the-Fold Money-Page CTAs */}
+          <div className="pt-4 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 border-t border-slate-100">
+            <div className="flex items-center gap-3">
+              <div className="w-10 h-10 rounded-full bg-slate-900 text-white font-bold font-mono flex items-center justify-center text-xs shadow-xs">
+                {post.author.name.split(" ").map(n => n[0]).join("")}
+              </div>
+              <div>
+                <div className="text-xs font-bold text-slate-900">{post.author.name}</div>
+                <div className="text-[11px] text-slate-500">{post.author.role}</div>
+              </div>
             </div>
-            <div>
-              <div className="text-xs font-bold text-slate-900">{post.author.name}</div>
-              <div className="text-[11px] text-slate-500">{post.author.role}</div>
+            <div className="flex flex-wrap items-center gap-2.5">
+              <Link
+                href="/tools/ssp-allocation-calculator"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs transition"
+              >
+                <span>Free SSP Calculator</span>
+                <ArrowRight className="w-3.5 h-3.5" />
+              </Link>
+              <Link
+                href="/samples/ssp-sample"
+                className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold text-xs transition"
+              >
+                <span>Sample Audit Workpaper</span>
+              </Link>
             </div>
           </div>
         </div>

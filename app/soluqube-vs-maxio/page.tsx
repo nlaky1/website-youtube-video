@@ -184,18 +184,18 @@ export default function SoluqubeVsMaxioPage() {
 
           <div className="flex flex-wrap gap-4 pt-2">
             <Link
-              href="/audit"
+              href="/tools/ssp-allocation-calculator"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-slate-900 text-white font-semibold text-sm hover:bg-slate-800 transition shadow-sm"
             >
-              <span>Free 3-Contract Audit-Defense Workpaper</span>
+              <span>Free SSP Allocation Calculator</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
             <Link
-              href="/book-demo"
+              href="/samples/ssp-sample"
               className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-white border border-slate-300 text-slate-800 font-semibold text-sm hover:bg-slate-50 transition"
             >
-              <Clock className="w-4 h-4 text-slate-500" />
-              <span>Book 15-Min Technical Walkthrough</span>
+              <FileText className="w-4 h-4 text-slate-500" />
+              <span>View Sample Audit Workpaper</span>
             </Link>
           </div>
         </div>

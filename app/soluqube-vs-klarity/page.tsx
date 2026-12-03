@@ -98,6 +98,21 @@ export default function SoluqubeVsKlarityPage() {
           <p className="text-base text-slate-300 leading-relaxed">
             Klarity uses AI to read Order Forms and populate human review checklists—but <strong className="text-white">stops short of calculating your revenue schedules</strong>, leaving you dependent on spreadsheets or complex ERP custom scripts. Soluqube is a <span className="text-purple-400 font-semibold">contract-to-ledger subledger</span>: you confirm the obligations and prices, it runs the integer (BigInt) allocation and schedule, and exports journal lines you review and post.
           </p>
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <Link
+              href="/tools/ssp-allocation-calculator"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-purple-600 hover:bg-purple-500 text-white font-semibold text-sm transition"
+            >
+              <span>Free SSP Allocation Calculator</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/samples/ssp-sample"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-sm transition"
+            >
+              <span>View Sample Audit Workpaper</span>
+            </Link>
+          </div>
         </div>
 
         {/* Architectural Workflow Diagram */}

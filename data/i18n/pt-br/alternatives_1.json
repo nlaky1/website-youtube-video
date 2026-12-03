@@ -149,7 +149,7 @@
   },
   "netsuite-arm": {
    "slug": "netsuite-arm",
-   "title": "Principais alternativas ao NetSuite ARM em 2026 [RevRec Zero-Drift]",
+   "title": "Principais alternativas ao NetSuite ARM em 2026 [ASC 606 e SSP]",
    "description": "Alternativas ao NetSuite ARM comparadas por aderência à ASC 606, alocação de SSP e preço. Papéis de trabalho com conciliação até o centavo.",
    "intro": "O NetSuite Advanced Revenue Management (ARM) mantém o reconhecimento de receita dentro do NetSuite, com alocação por valor justo por meio de um complemento separado, o Revenue Allocation. As equipes buscam alternativas quando acham a configuração pesada, precisam de ajuda de parceiros para migrar ou querem análise de SSP e tratamento de modificações fora do ERP.",
    "whyLook": [

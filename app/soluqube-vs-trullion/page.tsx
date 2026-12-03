@@ -102,6 +102,21 @@ export default function SoluqubeVsTrullionPage() {
           <p className="text-base text-slate-300 leading-relaxed">
             Trullion sells <span className="text-rose-400 font-semibold">annual enterprise contracts</span> (pricing not published) through a sales-qualification process, and does not advertise <strong className="text-white">Indian GAAP (Ind AS 115)</strong> support or statutory GST isolation. Soluqube gives finance leaders per-contract SSP allocation with integer (BigInt) micro-cent precision starting at <span className="text-emerald-400 font-semibold">$475 for up to 10 contracts</span>.
           </p>
+          <div className="flex flex-wrap justify-center gap-3 pt-2">
+            <Link
+              href="/tools/ssp-allocation-calculator"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-semibold text-sm transition"
+            >
+              <span>Free SSP Allocation Calculator</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
+            <Link
+              href="/samples/ssp-sample"
+              className="inline-flex items-center gap-2 px-5 py-2.5 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 font-semibold text-sm transition"
+            >
+              <span>View Sample Audit Workpaper</span>
+            </Link>
+          </div>
         </div>
 
         {/* Quick Decision Cards */}

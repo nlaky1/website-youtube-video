@@ -508,9 +508,9 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
     slug: "zuora-revpro",
     subject: "zuora",
     subjectName: "Zuora RevPro",
-    title: "Zuora RevPro Alternatives (Zuora Revenue) 2026",
+    title: "Zuora RevPro Alternatives (2026): Lighter ASC 606 Engines",
     description:
-      "Zuora Revenue (RevPro) alternatives compared for ASC 606: subledgers, ERP modules and lighter tools, with limits and pricing from vendor sites.",
+      "Compare Zuora RevPro (Zuora Revenue) alternatives for ASC 606 SSP allocation and audit workpapers—with free SSP calculator and sample workpaper.",
     intro:
       "Zuora Revenue, which many teams still call RevPro, is an enterprise revenue automation product within Zuora's quote-to-cash suite, with SSP modelling, modification rules and SOX-oriented controls. Teams look at alternatives when they want something lighter, already run an ERP with a revenue module, or do not use Zuora Billing.",
     whyLook: [
@@ -644,7 +644,7 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
     slug: "netsuite-arm",
     subject: "netsuite",
     subjectName: "NetSuite ARM",
-    title: "Top NetSuite ARM Alternatives in 2026 [Zero-Drift RevRec]",
+    title: "Top NetSuite ARM Alternatives in 2026 [ASC 606 & SSP]",
     description:
       "Top NetSuite ARM alternatives compared for ASC 606 fit, SSP allocation, and pricing. Clean workpapers with schedule tie-outs down to the exact cent.",
     intro:

@@ -100,6 +100,20 @@ export default function GlossaryTermPage({ params }: Props) {
           >
             {t.definition}
           </p>
+          <div className="flex flex-wrap items-center gap-2.5 pt-1">
+            <Link
+              href="/tools/ssp-allocation-calculator"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-slate-900 hover:bg-slate-800 text-white font-semibold text-xs transition"
+            >
+              <span>Free SSP Allocation Calculator</span>
+            </Link>
+            <Link
+              href="/samples/ssp-sample"
+              className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-lg bg-white hover:bg-slate-50 text-slate-800 border border-slate-300 font-semibold text-xs transition"
+            >
+              <span>Download Sample Workpaper</span>
+            </Link>
+          </div>
         </header>
 
         <section className="space-y-3">
