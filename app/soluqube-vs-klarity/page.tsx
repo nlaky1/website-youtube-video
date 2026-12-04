@@ -212,6 +212,11 @@ export default function SoluqubeVsKlarityPage() {
                   <td className="p-3.5 text-slate-400">Accounting memos and checklist summaries</td>
                 </tr>
                 <tr>
+                  <td className="p-3.5 font-semibold text-slate-200">ERP &amp; Volume Fit</td>
+                  <td className="p-3.5 text-purple-400 font-bold bg-purple-950/20">ERP-agnostic (QuickBooks, Xero, NetSuite, Sage Intacct via CSV/Excel); 48-hour proof run</td>
+                  <td className="p-3.5 text-slate-400">NetSuite / SAP / Oracle / Workday only (no QuickBooks or Xero); 4–8 week setup; built for 200+ contracts/qtr</td>
+                </tr>
+                <tr>
                   <td className="p-3.5 font-semibold text-slate-200">Pricing &amp; Contract Terms</td>
                   <td className="p-3.5 text-purple-400 font-mono font-bold bg-purple-950/20">$475 per workpaper (10 contracts) / $49/mo firm access</td>
                   <td className="p-3.5 text-slate-400 font-mono">Enterprise quotes (pricing not published)</td>

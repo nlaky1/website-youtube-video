@@ -223,6 +223,10 @@ export default function SoluqubeVsMaxioPage() {
                 <span className="text-amber-500 font-bold">●</span>
                 <span>Blind to physical contract PDF clauses and handwritten amendments</span>
               </li>
+              <li className="flex items-center gap-2">
+                <span className="text-amber-500 font-bold">●</span>
+                <span>Merged SaaSOptics (Core) + Chargify (Advanced Billing) stack can introduce ERP/QuickBooks sync friction and consultant-heavy onboarding</span>
+              </li>
             </ul>
           </div>
 

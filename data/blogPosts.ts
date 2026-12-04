@@ -4878,8 +4878,7 @@ To evaluate your contract allocations, try our free [SSP Allocation Calculator](
     title: "Can Sage Intacct Handle ASC 606 Hybrid Subscriptions?",
     subtitle: "See where Sage Intacct breaks on hybrid SSP allocations and Salesforce CPQ sync, plus how to export clean tie-out journal entries.",
     publishedAt: "November 9, 2026",
-    updatedAt: "December 2, 2026",
-    updatedAt: "November 9, 2026",
+    updatedAt: "December 4, 2026",
     readTime: "11 min read",
     author: {
       name: "Soluqube Editorial",
@@ -4919,7 +4918,9 @@ To evaluate your contract allocations, try our free [SSP Allocation Calculator](
         answer: "Soluqube acts as a dedicated contract revenue engine sitting between Salesforce CPQ and Sage Intacct. It ingests contract terms, calculates relative SSP allocations using exact integer arithmetic, absorbs terminal remainder cents so schedules tie to $0.00, and exports pre-formatted journal batches directly into Sage Intacct General Ledger with immutable audit workpapers."
       }
     ],
-    content: `## The hybrid subscription challenge under ASC 606 and IFRS 15
+    content: `## Can Sage Intacct handle ASC 606 and IFRS 15 for hybrid subscription contracts?
+
+**Sage Intacct handles standard ratable subscriptions reliably via its Contracts module, but it struggles natively with hybrid subscription contracts that mix point-in-time licenses, usage tiers, services milestones, and Salesforce CPQ bundle discounts.** When those elements are combined or amended mid-term, finance teams typically hit multi-element SSP allocation limits and fall back to manual Excel schedules to keep ASC 606 Step 4 and IFRS 15 compliant.
 
 Modern B2B enterprise agreements rarely follow simple, single-line subscription models. High-growth software vendors increasingly close **hybrid subscription contracts** that bundle diverse revenue streams into a single executed Master Services Agreement (MSA) and Order Form:
 
