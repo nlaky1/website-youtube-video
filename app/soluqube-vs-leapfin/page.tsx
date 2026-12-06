@@ -47,6 +47,20 @@ export default function SoluqubeVsLeapfinPage() {
         "mainEntityOfPage": "https://soluqube.com/soluqube-vs-leapfin",
         "datePublished": "2026-10-13",
         "image": "https://soluqube.com/og-image.jpg"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://soluqube.com/soluqube-vs-leapfin#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does Soluqube compare to Leapfin for SaaS revenue accounting?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Leapfin (joining Airwallex) is an enterprise transaction-data pipeline built for millions of high-volume B2C payment events per hour. Soluqube is built for B2B SaaS contracts with bespoke MSA/SOW terms, multi-element bundles, ramp pricing, Ind AS 115 18% GST isolation, and SHA-256 hashed workpapers with verbatim clause citations, starting at $475 per 10-contract workpaper or $49/month firm access."
+            }
+          }
+        ]
       }
     ]
   };
@@ -114,6 +128,13 @@ export default function SoluqubeVsLeapfinPage() {
               <span>View Sample Audit Workpaper</span>
             </Link>
           </div>
+          <aside
+            className="max-w-3xl mx-auto mb-10 p-4 rounded-xl bg-slate-900/60 border border-cyan-500/30 text-xs sm:text-sm text-slate-300 leading-relaxed text-left"
+            data-ai-answer="direct"
+          >
+            <strong className="text-white block mb-1">How does Soluqube compare to Leapfin for SaaS revenue accounting?</strong>
+            Leapfin (joining Airwallex) is an enterprise transaction-data pipeline built to normalize millions of high-volume B2C payment events per hour from Stripe, Adyen, and app stores into NetSuite. Soluqube is built for the opposite problem: complex B2B SaaS contracts with bespoke MSA/SOW terms, multi-element bundles, ramp pricing, and external audit sampling. Rather than building an event-streaming pipeline, finance teams confirm contract obligations and SSPs in Soluqube and receive relative-SSP allocations, full-term schedules computed in integer (BigInt) arithmetic that ties to the cent, Ind AS 115 18% GST isolation for INR contracts, and SHA-256 hashed workpapers with verbatim clause citations. Soluqube publishes flat-fee pricing ($475 per 10-contract workpaper or $49/month firm access) and offers a free 3-contract proof run within 48 hours.
+          </aside>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-left">
             <div className="p-4 rounded-xl border border-slate-800 bg-slate-900/40">

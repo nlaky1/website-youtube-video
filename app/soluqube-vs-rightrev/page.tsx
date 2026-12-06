@@ -47,6 +47,20 @@ export default function SoluqubeVsRightRevPage() {
         "mainEntityOfPage": "https://soluqube.com/soluqube-vs-rightrev",
         "datePublished": "2026-10-13",
         "image": "https://soluqube.com/og-image.jpg"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://soluqube.com/soluqube-vs-rightrev#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does Soluqube compare to RightRev for B2B SaaS revenue recognition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "RightRev is an enterprise revenue subledger with a Salesforce-native edition and custom demo-gated pricing designed for organizations coupled to Salesforce CPQ, NetSuite, SAP, or Workday. Soluqube is CRM-agnostic and works from signed MSA, SOW, and Order Form terms across any CRM or GL, publishing flat-fee pricing ($475 per 10-contract workpaper or $49/month firm access) with a free 3-contract proof run in 48 hours."
+            }
+          }
+        ]
       }
     ]
   };
@@ -114,6 +128,13 @@ export default function SoluqubeVsRightRevPage() {
               <span>View Sample Audit Workpaper</span>
             </Link>
           </div>
+          <aside
+            className="max-w-3xl mx-auto mb-10 p-4 rounded-xl bg-slate-900/60 border border-cyan-500/30 text-xs sm:text-sm text-slate-300 leading-relaxed text-left"
+            data-ai-answer="direct"
+          >
+            <strong className="text-white block mb-1">How does Soluqube compare to RightRev for B2B SaaS revenue recognition?</strong>
+            RightRev is an enterprise revenue subledger with a Salesforce-native edition and custom demo-gated pricing (/pricing/ is not published), designed for organizations deeply coupled to Salesforce CPQ, NetSuite, SAP, or Workday. Soluqube is a standalone, CRM-agnostic contract-to-ledger engine that works directly from signed MSA, SOW, and Order Form terms regardless of whether you use HubSpot, Salesforce, Stripe, QuickBooks, Xero, or NetSuite. You confirm the performance obligations, transaction price, and SSPs, and Soluqube generates the relative-SSP allocation, a full-term monthly schedule in integer (BigInt) math that ties to the cent, clause evidence per obligation, and SHA-256 hashed CSV/Excel exports you review and post. Soluqube publishes transparent pricing ($475 per 10-contract workpaper or $49/month firm tool access) and delivers a free 3-contract proof run in 48 hours.
+          </aside>
 
           <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 max-w-3xl mx-auto text-left">
             <div className="p-4 rounded-xl border border-slate-800 bg-slate-900/40">

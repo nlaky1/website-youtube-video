@@ -44,6 +44,28 @@ export default function SoluqubeVsKlarityPage() {
         "mainEntityOfPage": "https://soluqube.com/soluqube-vs-klarity",
         "datePublished": "2026-10-13",
         "image": "https://soluqube.com/og-image.jpg"
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://soluqube.com/soluqube-vs-klarity#faq",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How does Soluqube compare to Klarity for ASC 606 revenue recognition?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Klarity uses AI to extract terms from enterprise Order Forms and populate human review checklists for NetSuite, SAP, Oracle, and Workday, with no QuickBooks or Xero integration and custom enterprise pricing. Soluqube is a standalone contract-to-ledger subledger for QuickBooks, Xero, NetSuite, and Sage Intacct that computes relative-SSP allocations and schedules in integer (BigInt) math rounded to cents with SHA-256 export hashes."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "What is the pricing and implementation difference between Soluqube and Klarity?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Klarity uses custom enterprise quotes and 4 to 8 week implementations targeting 200+ contracts per quarter. Soluqube publishes transparent pricing at $475 per 10-contract audit workpaper or $49/month for firm tool access, starting with a free 3-contract proof run delivered in 48 hours."
+            }
+          }
+        ]
       }
     ]
   };
@@ -113,6 +135,13 @@ export default function SoluqubeVsKlarityPage() {
               <span>View Sample Audit Workpaper</span>
             </Link>
           </div>
+          <aside
+            className="mt-4 p-4 rounded-xl bg-slate-900/70 border border-purple-500/30 text-xs sm:text-sm text-slate-300 leading-relaxed"
+            data-ai-answer="direct"
+          >
+            <strong className="text-white block mb-1">How does Soluqube compare to Klarity for ASC 606 revenue recognition?</strong>
+            Soluqube and Klarity solve different layers of the revenue close. Klarity uses AI to extract terms from enterprise Order Forms and populate human review checklists for NetSuite, SAP, Oracle, and Workday—stopping short of running standalone relative-SSP schedules, and offering no QuickBooks or Xero integration with custom enterprise pricing and 4–8 week implementations. Soluqube is a standalone contract-to-ledger revenue subledger built for B2B SaaS teams on QuickBooks, Xero, NetSuite, or Sage Intacct. You confirm extracted obligations and prices, and Soluqube computes relative-SSP allocations and full-term schedules in integer (BigInt) arithmetic rounded to cents with terminal-period remainder absorption, plus page-and-excerpt clause citations and SHA-256 export hashes. Pricing is published at $475 per 10-contract audit workpaper or $49/month for firm tool access, starting with a free 3-contract proof run delivered in 48 hours.
+          </aside>
         </div>
 
         {/* Architectural Workflow Diagram */}
