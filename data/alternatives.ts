@@ -532,6 +532,13 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
       { vendor: "soluqube", fit: "Not a RevPro replacement: a narrow engine for producing defensible allocations and schedules on the contracts under audit, beside your ERP." },
     ],
     relatedPost: { href: "/blog/zuora-revpro-vs-soluqube-6-month-erp-implementation-trap", label: "Zuora RevPro vs Soluqube: the implementation trade-off" },
+    faqs: [
+      {
+        question: "What replaces Zuora for revenue recognition?",
+        answer:
+          "Teams replacing Zuora Revenue (RevPro) typically choose Chargebee RevRec or RightRev for full-stack ERP subledgers, Maxio or Zenskar if replacing billing at the same time, or Sage Intacct Contracts inside an Intacct ERP. If you only need defensible relative-SSP allocations and hashed audit workpapers without a 6-month ERP project, Soluqube runs standalone beside your existing GL.",
+      },
+    ],
   },
   {
     slug: "chargebee-revrec",
@@ -590,6 +597,11 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
       { vendor: "soluqube", fit: "Covers Ind AS 115 with GST isolation as well as ASC 606, for allocation and schedules only. It does no billing or collections." },
     ],
     faqs: [
+      {
+        question: "How well does Tabs support revenue recognition and ASC 606 compliance in reducing audit risk from manually tracked subscription milestones?",
+        answer:
+          "Tabs supports ASC 606 revenue recognition for usage, commitments, and hybrid billing plans, helping replace manual milestone tracking in spreadsheets. However, its public pages do not document IFRS 15 or relative-SSP allocation workpapers—so teams facing complex multi-element audits often compare Tabs against standalone SSP subledgers or pair it with Soluqube's hashed audit-defense workpapers.",
+      },
       {
         question: "What are the best alternatives to Tabs for B2B billing?",
         answer:

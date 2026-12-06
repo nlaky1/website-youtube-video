@@ -1922,6 +1922,10 @@ Run your own subscription and implementation bundle through the [SSP allocation 
     ],
     faqs: [
       {
+        question: "What's the best way to manage multi-year contracts with price ramps?",
+        answer: "Under ASC 606-10-25-14(b), if a multi-year price ramp delivers the same stand-ready SaaS access each year, treat the entire term as one series obligation, sum the total fixed consideration, and recognize revenue ratably across all months rather than following the stepping invoices. Track the difference between cumulative revenue recognized and amounts billed as a contract asset (when revenue leads billing) or contract liability (when billing leads revenue)."
+      },
+      {
         question: "Does revenue on a ramp deal follow the invoices?",
         answer: "Not when the subscription is one series obligation delivering the same service each period. Revenue follows the transfer of the service over time, so it is recognised ratably, and the gap between invoices and revenue appears as a contract asset or contract liability."
       },
@@ -1935,7 +1939,10 @@ Run your own subscription and implementation bundle through the [SSP allocation 
       }
     ],
     engineVerified: true,
-    content: `
+    content: `## What’s the best way to manage multi-year contracts with price ramps?
+
+The compliant way to manage multi-year SaaS contracts with price ramps under ASC 606-10-25-14(b) is to aggregate the total fixed contract value across all years and recognize revenue ratably over the full term rather than matching each year's stepping invoice. You then book the timing difference between ratable revenue and annual billing as a contract asset or contract liability until the schedule closes at $0.00.
+
 Ramp pricing is common in multi-year SaaS deals: the customer pays less in year 1 and more in later years for the same subscription. The invoices rise, but revenue often does not follow them. This worked example takes a three-year ramp of $60,000, $90,000 and $120,000, treats it as one series performance obligation, and shows the engine's ratable schedule alongside the contract asset and contract liability that the billing creates.
 
 ## What is the contract in this example?
@@ -5334,9 +5341,9 @@ Test your multi-element allocations with our free [SSP Allocation Calculator](ht
         answer: "The core principle and category examples are converged between ASC 606-10-50-5 and IFRS 15.114. However, ASC 606 provides a simplified disaggregation relief election for nonpublic US GAAP entities, whereas IFRS 15 applies uniformly without private-company relief."
       }
     ],
-    content: `## What disaggregated revenue means under ASC 606
+    content: `## What is disaggregated revenue?
 
-**Disaggregated revenue** is the mandatory breakdown of an entity's total revenue from contracts with customers (\`ASC 606-10-50-5\` and \`IFRS 15.114\`) into distinct categories that depict how economic factors affect the nature, amount, timing, and uncertainty of revenue and cash flows.
+**Disaggregated revenue** is the mandatory breakdown of an entity's total revenue from contracts with customers (\`ASC 606-10-50-5\` and \`IFRS 15.114\`) into distinct economic categories—such as timing of transfer (point-in-time vs. over-time), product line, or geography. It shows investors and auditors how economic factors affect the nature, amount, timing, and uncertainty of revenue and cash flows.
 
 Instead of reporting a single top-line "Revenue: $48.0M" number on the income statement, management must disclose a granular table in the revenue footnote showing the underlying drivers—such as recurring SaaS subscriptions recognized over time versus upfront software licenses or implementation services.
 
