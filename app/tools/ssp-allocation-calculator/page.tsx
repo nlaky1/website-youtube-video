@@ -144,26 +144,25 @@ export default function SspAllocationCalculatorPage() {
         {/* CTA */}
         <div className="text-center bg-slate-900 text-white rounded-3xl p-10 sm:p-14 shadow-xl">
           <h2 className="text-2xl sm:text-3xl font-extrabold tracking-tight">
-            Run this on your real contracts — free design-partner seat
+            Get a Free 3-Contract Audit-Defense Workpaper in 48 Hours
           </h2>
           <p className="mt-3 text-slate-300 text-sm max-w-xl mx-auto">
-            Send real contracts and get the relative-SSP allocation, a full-term schedule that ties to the cent, clause
-            evidence (page + excerpt) per obligation, and a hashed evidence workpaper. 60 days free.
+            Send up to 3 signed contracts and receive the relative-SSP allocation, a full-term schedule that ties to the cent, clause evidence (page + excerpt) per obligation, and a SHA-256 hashed workpaper—zero setup or ERP migration.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row items-center justify-center gap-4">
             <Link
-              href="/design-partners"
+              href="/book-demo"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full text-xs font-semibold text-slate-900 bg-white hover:bg-slate-100 shadow-md transition-all"
             >
-              <span>Apply for a design-partner seat</span>
+              <span>Request Free 3-Contract Proof Run</span>
               <ArrowRight className="w-4 h-4" />
             </Link>
-            <a
-              href={SIGNUP_URL}
+            <Link
+              href="/samples/ssp-sample"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-8 py-3.5 rounded-full text-xs font-semibold text-white bg-slate-800 hover:bg-slate-700 border border-slate-700 shadow-sm transition-all"
             >
-              <span>Create a free account</span>
-            </a>
+              <span>View Sample Audit Workpaper</span>
+            </Link>
           </div>
           <p className="mt-6 text-[11px] font-mono text-slate-400">Patent Pending (App. No. 202621096305)</p>
         </div>

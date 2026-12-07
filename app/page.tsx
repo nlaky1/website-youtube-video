@@ -330,9 +330,12 @@ export default function Home() {
             When your auditor questions a standalone selling price allocation, Soluqube produces the deterministic allocation, the full-term schedule that ties to $0.00, and a hashed evidence workpaper — integer arithmetic under ASC 606 and Ind AS 115, not a spreadsheet.
           </p>
 
-          {/* Direct answer (SEO sprint 4.1) */}
-          <p className="mt-6 max-w-3xl mx-auto text-left text-sm sm:text-base text-slate-700 leading-relaxed bg-slate-50 border border-slate-200 rounded-2xl px-5 py-4">
-            Soluqube allocates a SaaS contract&apos;s transaction price by relative standalone selling price under ASC 606 and Ind AS 115, then builds the full-term schedule in integer arithmetic so it ties to the contract value to the cent. Each obligation links to its contract clause, and the export carries a SHA-256 hash for re-performance.
+          {/* Direct answer (134-167 word AEO citable block) */}
+          <p
+            data-ai-answer="direct"
+            className="mt-6 max-w-3xl mx-auto text-left text-sm sm:text-base text-slate-700 leading-relaxed bg-slate-50 border border-slate-200 rounded-2xl px-5 py-4"
+          >
+            Soluqube is a standalone ASC 606 and Ind AS 115 revenue allocation and schedule subledger for B2B SaaS finance teams and accounting firms on QuickBooks, Xero, NetSuite, or Sage Intacct. When external auditors question a multi-element standalone selling price (SSP) allocation, Soluqube ingests signed contract PDFs, records clause evidence per obligation (page, verbatim excerpt, and a highlighted line on uploaded text-layer PDFs), and computes relative-SSP allocations and full-term schedules in integer (BigInt) arithmetic rounded to cents with terminal-period remainder absorption so every schedule ends at $0.00 deferred. For Indian GAAP (Ind AS 115) INR contracts, 18% statutory GST is isolated prior to allocation. Every export includes a SHA-256 integrity hash for independent re-performance. Pricing is published at $49/month for firm tool access or $475 per 10-contract audit workpaper, starting with a free 3-contract proof run in 48 hours.
           </p>
 
           {/* Dual Call-to-Action */}
@@ -345,15 +348,13 @@ export default function Home() {
               <ArrowRight className="w-4 h-4 text-slate-300" />
             </a>
 
-            <a
-              href="https://app.soluqube.com/"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/tools/ssp-allocation-calculator"
               className="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-full text-sm font-semibold text-slate-800 bg-white hover:bg-slate-50 border border-slate-300 shadow-sm transition-all"
             >
-              <span>Launch Live Interactive Canvas</span>
-              <ExternalLink className="w-4 h-4 text-slate-400" />
-            </a>
+              <span>Try Free SSP Calculator (No Signup)</span>
+              <ArrowRight className="w-4 h-4 text-slate-400" />
+            </Link>
           </div>
 
           {/* Proof Metric Bar */}
